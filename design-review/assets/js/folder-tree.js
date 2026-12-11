@@ -246,6 +246,26 @@ window.FOLDER_TREE = {
         {
           "title": "20260914-REST",
           "set": "restaurant-20260914-rest"
+        },
+        {
+          "title": "20261210",
+          "set": "restaurant-20261210"
+        },
+        {
+          "title": "20261210-1",
+          "set": "restaurant-20261210-1"
+        },
+        {
+          "title": "20261210-EXTERIOR",
+          "set": "restaurant-20261210-exterior"
+        },
+        {
+          "title": "20261210-INTERIOR-PD",
+          "set": "restaurant-20261210-interior-pd"
+        },
+        {
+          "title": "20261211-INTERIOR PD",
+          "set": "restaurant-20261211-interior-pd"
         }
       ]
     }
