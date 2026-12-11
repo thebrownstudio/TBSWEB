@@ -241,6 +241,201 @@ window.PACKAGES = {
   ],
   "la-costa": [
     {
+      "slug": "restaurant-20261210-exterior",
+      "title": "20261210-EXTERIOR",
+      "issued": "",
+      "note": "",
+      "driveFolderId": "",
+      "items": [
+        {
+          "id": "1R9GxRmHO_ewP2EP67cnBy5-0Oinlq3ik",
+          "name": "Image50_000",
+          "type": "image"
+        },
+        {
+          "id": "1DfgzpbUd3OUcqvfrzHRrCdnNxz-QrtJN",
+          "name": "Image51_000",
+          "type": "image"
+        },
+        {
+          "id": "123FpwGH3w5SZaVyzFUEA4JxkwZZQPIYB",
+          "name": "Image52_000",
+          "type": "image"
+        },
+        {
+          "id": "1HSPWn5yyWk72S7_J8DcetKv9iGz35150",
+          "name": "Image53_000",
+          "type": "image"
+        },
+        {
+          "id": "10ARxhz1ILW40aGZ7YZn1An0IJAQEAalt",
+          "name": "Image54_000",
+          "type": "image"
+        },
+        {
+          "id": "1457nJlJz9cHh5RUC976gNREHgPgawDCg",
+          "name": "Image56_000",
+          "type": "image"
+        },
+        {
+          "id": "1oGplglmUUjeXAogKFih-nYJgg9664RCL",
+          "name": "Image57_000",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "slug": "restaurant-20261211-interior-pd",
+      "title": "20261211-INTERIOR PD",
+      "issued": "",
+      "note": "",
+      "driveFolderId": "",
+      "items": [
+        {
+          "id": "1ZHn3XR9jzHEPnLl8qM9ryvatYoEjIGR1",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study02A_Populated_121026_PDB_WIP_01",
+          "type": "image"
+        },
+        {
+          "id": "1IQIgl55Aw8i7DSldgCTDgnmTg5O2L7K7",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study02B_Populated_121026_PDB_WIP_01.jpeg",
+          "type": "image"
+        },
+        {
+          "id": "1fdJ2FgKgBHz3slvgAObj6p13qdDiamm3",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study02C_Populated_121026_PDB_WIP_01.jpeg",
+          "type": "image"
+        },
+        {
+          "id": "1SrGCgazIBBS1UeBKTo7GdmkLFQLsnSnp",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study02D_Populated_121026_PDB_WIP_01.jpeg",
+          "type": "image"
+        },
+        {
+          "id": "1BdD_kNglfEN-WOz2lJbZjZ9_XaNVH1KS",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study02E_Populated_121026_PDB_WIP_01.jpeg",
+          "type": "image"
+        },
+        {
+          "id": "1six8E4bG1NhDxw8e9EG_fN9EzufASqPi",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study02F_Populated_121026_PDB_WIP_01.jpeg",
+          "type": "image"
+        },
+        {
+          "id": "1oHd3Wxk2kIp9BsrYy1K88GHDXa6ShlB1",
+          "name": "Thumbs",
+          "type": "file"
+        }
+      ]
+    },
+    {
+      "slug": "restaurant-20261210-interior-pd",
+      "title": "20261210-INTERIOR-PD",
+      "issued": "",
+      "note": "",
+      "driveFolderId": "",
+      "items": [
+        {
+          "id": "1tqzf_w9t57nyGowZ2uTHLLyX5AaVMSGq",
+          "name": "Thumbs",
+          "type": "file"
+        }
+      ]
+    },
+    {
+      "slug": "restaurant-20261210-1",
+      "title": "20261210-1",
+      "issued": "",
+      "note": "",
+      "driveFolderId": "",
+      "items": [
+        {
+          "id": "1z2fVQzfVOkMPKxqNOmOEubIips3evOfW",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study01A_121026_PDB_WIP_01",
+          "type": "image"
+        },
+        {
+          "id": "1Yebrbp0AkGQbQc_FSC3nIc1-9d1GFIfO",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study01A_121026_PDB_WIP_02",
+          "type": "image"
+        },
+        {
+          "id": "1b3uf424st5KZ5B0WNrYnPgBOQdSFN1k3",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study01A_121026_PDB_WIP_03",
+          "type": "image"
+        },
+        {
+          "id": "1QRPnA353h-2vWsZh8Y6BGXThyIluF-sv",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study01A_121026_PDB_WIP_04",
+          "type": "image"
+        },
+        {
+          "id": "125vrOxBybZEz49bejzoPlvsMOHQbJt1W",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study01A_121026_PDB_WIP_05",
+          "type": "image"
+        },
+        {
+          "id": "1P2iRnOnPAzdvqBHx3r5vzPERp1xt78Bd",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study01A_121026_PDB_WIP_06",
+          "type": "image"
+        },
+        {
+          "id": "1lHaMXqimc7MyPFNFXEv4vXMoF_YTKhhY",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study01A_121026_PDB_WIP_07",
+          "type": "image"
+        },
+        {
+          "id": "1YBQh1ylJ2tYJ9Qp4qqQUjgW7THyUAFED",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study01A_121026_PDB_WIP_08",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "slug": "restaurant-20261210",
+      "title": "20261210",
+      "issued": "",
+      "note": "",
+      "driveFolderId": "",
+      "items": [
+        {
+          "id": "1G3jqnfVqwjR1IdFEysUJ3ALaCMj_KqSC",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study02A_Populated_121026_PDB_WIP_01",
+          "type": "image"
+        },
+        {
+          "id": "1vjOcxw3nIneP1N1HzrXnXy1aGv5L4GUN",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study02B_Populated_121026_PDB_WIP_01.jpeg",
+          "type": "image"
+        },
+        {
+          "id": "1TBjeVCXOnBXJdZoB0qMwBGSGpu-W0oBB",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study02C_Populated_121026_PDB_WIP_01.jpeg",
+          "type": "image"
+        },
+        {
+          "id": "1Jf4i7ZdD5rVg44fPnGmHvQjzpU3BDULC",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study02D_Populated_121026_PDB_WIP_01.jpeg",
+          "type": "image"
+        },
+        {
+          "id": "1zhWEdFDX6-9bcKPCW_PdgThI0AhhmtUI",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study02E_Populated_121026_PDB_WIP_01.jpeg",
+          "type": "image"
+        },
+        {
+          "id": "1jJF8XYwb9wxiBBbOB4qXyqVZbLX2m0Pn",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study02F_Populated_121026_PDB_WIP_01.jpeg",
+          "type": "image"
+        },
+        {
+          "id": "1FCk1NV-zW145BiRDt4pL0M-uyl2doRFZ",
+          "name": "Thumbs",
+          "type": "file"
+        }
+      ]
+    },
+    {
       "slug": "restaurant-20260914-rest",
       "title": "20260914-REST",
       "issued": "",
