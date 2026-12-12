@@ -248,6 +248,11 @@ window.PACKAGES = {
       "driveFolderId": "",
       "items": [
         {
+          "id": "18dFFO2IRDxyuL3Fs-1KtEGU_eKA4IH_e",
+          "name": "Copy of 2026-12-11 13-31-51 - Custom",
+          "type": "video"
+        },
+        {
           "id": "1R9GxRmHO_ewP2EP67cnBy5-0Oinlq3ik",
           "name": "Image50_000",
           "type": "image"
@@ -280,6 +285,26 @@ window.PACKAGES = {
         {
           "id": "1oGplglmUUjeXAogKFih-nYJgg9664RCL",
           "name": "Image57_000",
+          "type": "image"
+        },
+        {
+          "id": "1eybC9HFtMueotndvkDx0C6Flh658E99D",
+          "name": "Image58_000",
+          "type": "image"
+        },
+        {
+          "id": "1i0C6oT4Gr2AxBpD06po6PeKe2r4Z1PAi",
+          "name": "Image59_000",
+          "type": "image"
+        },
+        {
+          "id": "1-qOFReJE8MHICr46yCoXY1FHuzSVhRMk",
+          "name": "Image60_000",
+          "type": "image"
+        },
+        {
+          "id": "1DkK2m6tFIwHzFgI6XKnD0OA7whs4dtJb",
+          "name": "Image61_000",
           "type": "image"
         }
       ]
@@ -335,6 +360,46 @@ window.PACKAGES = {
       "note": "",
       "driveFolderId": "",
       "items": [
+        {
+          "id": "1odZO9PeMT0EViNYxxSwugnOJ3kL2Wi_8",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study01A_121026_PDB_WIP_01",
+          "type": "image"
+        },
+        {
+          "id": "120KS1p0m3RdU6ZcvLCAf0zJRJxlbFf5m",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study01A_121026_PDB_WIP_02",
+          "type": "image"
+        },
+        {
+          "id": "1JfDhrN-EohoGENQ4XeGvoMFxZRDxrQWC",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study01A_121026_PDB_WIP_03",
+          "type": "image"
+        },
+        {
+          "id": "16qbyseMpse5_0GAX_DEycjU49_J1Hy0N",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study01A_121026_PDB_WIP_04",
+          "type": "image"
+        },
+        {
+          "id": "1-3oYJPQroQFuSz-cmkG56GoFrD2j7bTU",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study01A_121026_PDB_WIP_05",
+          "type": "image"
+        },
+        {
+          "id": "1gh97TZ7jL6kxdL9YN0F4-3n0m47gkMDG",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study01A_121026_PDB_WIP_06",
+          "type": "image"
+        },
+        {
+          "id": "1WLlof5eZnNJoWOY6uPbtK9ss30E1zZKA",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study01A_121026_PDB_WIP_07",
+          "type": "image"
+        },
+        {
+          "id": "1WKJOq-PlgdNWbLOCWv9hKllOp7bKjUOj",
+          "name": "Brown_Studio_LaCosta_RestaurantInt_Study01A_121026_PDB_WIP_08",
+          "type": "image"
+        },
         {
           "id": "1tqzf_w9t57nyGowZ2uTHLLyX5AaVMSGq",
           "name": "Thumbs",
